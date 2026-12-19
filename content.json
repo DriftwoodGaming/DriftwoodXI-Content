@@ -1,7 +1,7 @@
 {
   "schema": 1,
-  "contentVersion": "2026.11.05",
-  "publishedAt": "2026-11-05T00:41:14.673Z",
+  "contentVersion": "2026.12.19",
+  "publishedAt": "2026-12-19T22:58:09.765Z",
   "packages": [
     {
       "id": "dwah",
@@ -146,11 +146,11 @@
     {
       "id": "dwleaderboard",
       "kind": "ashita-addon",
-      "version": "1.3.3",
-      "url": "https://raw.githubusercontent.com/DriftwoodGaming/DriftwoodXI-Content/main/packages/dwleaderboard-2118e2acc113.zip",
-      "sha256": "f271201e5efe0264a7034a17d49e6567085c7429679dff56f5ed344da8e96e2b",
-      "size": 37769,
-      "treeHash": "2118e2acc11375e772ef7ed975157ff54345b5ebc34a7a8d577d81119170eac2",
+      "version": "1.3.4",
+      "url": "https://raw.githubusercontent.com/DriftwoodGaming/DriftwoodXI-Content/main/packages/dwleaderboard-26882194c115.zip",
+      "sha256": "b67139f28b8ad79ef03b5558a7ebc1c5197882683f002fe7cf129d72d457ca3a",
+      "size": 37899,
+      "treeHash": "26882194c1154bdf48d878932dd379072f7e9ab0f816353d7ab1abdb8eac20f4",
       "summary": "The DriftwoodXI leaderboards: job levels, gil, kills, no-death streaks, storage, crafts, market deeds."
     },
     {
