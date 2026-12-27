@@ -1,15 +1,15 @@
 {
     "schema":  1,
-    "version":  "20260920-1151",
-    "publishedAt":  "2026-09-20T15:57:04.643Z",
-    "url":  "https://raw.githubusercontent.com/DriftwoodGaming/DriftwoodXI-Content/main/bundles/DriftwoodXI-Ashita-20260920-1151-b09080a215bb.zip",
-    "sha256":  "b09080a215bb57e6fb29e5983331f13beb7c2435062c3cfd0a0953e08a45ec95",
-    "size":  43748547,
+    "version":  "20261227-0012",
+    "publishedAt":  "2026-12-27T05:13:54.095Z",
+    "url":  "https://raw.githubusercontent.com/DriftwoodGaming/DriftwoodXI-Content/main/bundles/DriftwoodXI-Ashita-20261227-0012-6c8156b3f541.zip",
+    "sha256":  "6c8156b3f5417750b27ab98b4cf46a8609b8f1f7f80b8d03725b835068016402",
+    "size":  44209874,
     "core":  {
                  "version":  "4.3.2.1",
-                 "url":  "https://raw.githubusercontent.com/DriftwoodGaming/DriftwoodXI-Content/main/bundles/DriftwoodXI-AshitaCore-4.3.2.1-7f925cd38378.zip",
-                 "sha256":  "7f925cd38378b57975520616ebda0b99a4ca6a1ce62b7793261f0a03c992281e",
-                 "size":  6582689,
+                 "url":  "https://raw.githubusercontent.com/DriftwoodGaming/DriftwoodXI-Content/main/bundles/DriftwoodXI-AshitaCore-4.3.2.1-f4136cc6ed5e.zip",
+                 "sha256":  "f4136cc6ed5ef75d9a04b62c54d473c7ec2a9460da38d04a634fe215d2a9ea5d",
+                 "size":  6584268,
                  "files":  [
                                {
                                    "path":  "Ashita.dll",
@@ -25,6 +25,11 @@
                                    "path":  "config/ashita/ashita.datmap.ini",
                                    "sha256":  "20f3b977c6a2a3286cc87d13c3beffafa4d82fbd252e4f2bbd2443cf1179d865",
                                    "size":  10839
+                               },
+                               {
+                                   "path":  "config/ashita/ashita.offsets.ini",
+                                   "sha256":  "0734f7bbeff2442ec5accbd3d5aa425e9a7a794874476f3015764ec5e6b8c345",
+                                   "size":  3994
                                },
                                {
                                    "path":  "config/ashita/ashita.pointers.ini",
@@ -68,13 +73,13 @@
                                },
                                {
                                    "path":  "polplugins/extraslots.dll",
-                                   "sha256":  "758219b7e7567d0dbeff9404a16b913219ef183dd88ccd2f2109975b946528fd",
-                                   "size":  23040
+                                   "sha256":  "8acdeb9d0157827ebc2dbfb3404ac64a57dedca47391ab1ec2dda4de9812f10b",
+                                   "size":  23552
                                },
                                {
                                    "path":  "polplugins/quicky.dll",
-                                   "sha256":  "87798790210e30c14cfc39f821ccf6e6c59ea780f9475da831a5327c76a21be7",
-                                   "size":  154624
+                                   "sha256":  "bf445d60dc7093ed6a30d5fb89ed4e07b5abd19ebe026bf76a05c934b483440c",
+                                   "size":  155648
                                },
                                {
                                    "path":  "polplugins/sandbox.dll",
