@@ -1,7 +1,7 @@
 {
   "schema": 1,
-  "contentVersion": "2026.12.19",
-  "publishedAt": "2026-12-19T22:58:09.765Z",
+  "contentVersion": "2026.12.27",
+  "publishedAt": "2026-12-27T05:11:53.688Z",
   "packages": [
     {
       "id": "dwah",
@@ -188,7 +188,7 @@
       "kind": "ashita-addon",
       "version": "1.8.0",
       "url": "https://raw.githubusercontent.com/DriftwoodGaming/DriftwoodXI-Content/main/packages/dwnemesis-0ac17e18377f.zip",
-      "sha256": "835669644d2dd00242cfc2867ee420207650ea0a738bba31a20d4cf0f008e004",
+      "sha256": "b9759c02fefd887a6f8dda1dca22a642e78a1d1d2ff2375ec3b70619ca1437db",
       "size": 74578,
       "treeHash": "0ac17e18377f012709bac24a2b7ad36824e990699b6b12d0f9a38c86330edd24",
       "summary": "DriftwoodXI Nemesis: famous NMs at +100 in a private arena, personal chest, augmented drops."
@@ -296,11 +296,11 @@
     {
       "id": "dwtod",
       "kind": "ashita-addon",
-      "version": "1.0.7",
-      "url": "https://raw.githubusercontent.com/DriftwoodGaming/DriftwoodXI-Content/main/packages/dwtod-b19ae3076a3d.zip",
-      "sha256": "77a9cf4d1af4c5b4a21a3f9e6a1b25768d82b6c5768ec55d4d7b744e24139ab5",
-      "size": 68318,
-      "treeHash": "b19ae3076a3db31560bfe0bc8790dd7a63ce7431347feafab79ea0545b809cfb",
+      "version": "1.0.8",
+      "url": "https://raw.githubusercontent.com/DriftwoodGaming/DriftwoodXI-Content/main/packages/dwtod-457ac10c662d.zip",
+      "sha256": "143344735b9b09cf12ebd75d93efb31e0203251fe1689a3c4a371f46bb9dae7c",
+      "size": 68389,
+      "treeHash": "457ac10c662d82bed269c80c3b05db2b7ad54075aeb13764372592cba132e5e5",
       "summary": "DriftwoodXI Time of Death: every timer-pop NM, up or dead, with the server's own respawn clock."
     },
     {
